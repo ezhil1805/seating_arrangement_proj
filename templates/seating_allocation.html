@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seating Allocation</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Seating Allocation</h2>
+        <form action="{{ url_for('seating_allocation') }}" method="post" enctype="multipart/form-data">
+            <label>Upload CSE Students CSV:</label>
+            <input type="file" name="cse_students" required><br><br>
+
+            <label>Upload CSBS Students CSV:</label>
+            <input type="file" name="csbs_students" required><br><br>
+
+            <label>Upload ECE Students CSV:</label>
+            <input type="file" name="ece_students" required><br><br>
+
+            <label>Upload AIDS Students CSV:</label>
+            <input type="file" name="aids_students" required><br><br>
+
+            <label>Upload CSE Timetable CSV:</label>
+            <input type="file" name="cse_timetable" required><br><br>
+
+            <label>Upload CSBS Timetable CSV:</label>
+            <input type="file" name="csbs_timetable" required><br><br>
+
+            <label>Upload ECE Timetable CSV:</label>
+            <input type="file" name="ece_timetable" required><br><br>
+
+            <label>Upload AIDS Timetable CSV:</label>
+            <input type="file" name="aids_timetable" required><br><br>
+
+            <label>Upload Block/Bench Details CSV:</label>
+            <input type="file" name="eee_block_halls" required><br><br>
+
+            <button type="submit">Upload and Process Seating</button>
+        </form>
+    </div>
+</body>
+</html>

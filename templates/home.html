@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <img src="{{ url_for('static', filename='logo.png') }}" class="logo-top-right" alt="Align Logo">
+    <div class="container">
+    <h2>Welcome, {{ username }}!</h2>
+    {% if session['role'] == 'admin' %}
+    <a href="{{ url_for('invigilator_allocation') }}">
+        <button>Invigilator Allocation</button>
+    </a>
+    <a href="{{ url_for('seating_allocation') }}">
+        <button>Seating Allocation</button>
+    </a>
+{% elif session['role'] == 'user' %}
+    <a href="{{ url_for('my_duties') }}">
+        <button>View My Duties</button>
+    </a>
+{% endif %}
+    <br><br>
+    <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+</body>
+</html>

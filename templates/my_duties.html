@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Duties</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Duties for {{ username }}</h2>
+
+        {% if duties %}
+        <table border="1">
+            <tr>
+                <th>Date</th>
+                <th>Session</th>
+                <th>Block</th>
+                <th>Hall Number</th>
+            </tr>
+            {% for duty in duties %}
+            <tr>
+                <td>{{ duty['Date'] }}</td>
+                <td>{{ duty['Session'] }}</td>
+                <td>{{ duty['Block'] }}</td>
+                <td>{{ duty['Hall Number'] }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+        {% else %}
+        <p>No duties assigned yet.</p>
+        {% endif %}
+
+        <br>
+        <a href="{{ url_for('home') }}">Back to Home</a>
+    </div>
+</body>
+</html>

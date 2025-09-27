@@ -1,0 +1,217 @@
+Date,Session,Block,Hall Number,Invigilator,Designation
+2025-04-01,AN,CSBS,1,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-01,AN,CSBS,2,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-01,AN,CSBS,3,Mrs.R.JANANI,Assistant Professor
+2025-04-01,AN,CSBS,4,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-01,AN,CSBS,5,Mrs.D.YAMINI,Assistant Professor
+2025-04-01,AN,CSBS,6,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-01,AN,CSBS,7,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-01,AN,CSBS,8,Mrs.R.REKHA,Assistant Professor
+2025-04-01,AN,CSBS,9,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-01,AN,CSBS,10,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-01,AN,CSE 1,1,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-01,AN,CSE 1,2,Mr.S.JAYABALAN,Assistant Professor
+2025-04-01,AN,CSE 1,3,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-01,AN,CSE 1,4,Mrs. J. NITHYA,Assistant Professor
+2025-04-01,AN,CSE 1,5,Mrs.K. BHAVANI,Assistant Professor
+2025-04-01,AN,CSE 1,6,Mr.A.ARUN,Assistant Professor
+2025-04-01,AN,CSE 1,7,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-01,AN,CSE 1,8,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-01,AN,CSE 2,1,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-01,AN,CSE 2,2,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-01,AN,CSE 2,3,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-01,AN,CSE 2,4,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-01,AN,CSE 2,5,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-01,AN,CSE 2,6,Dr. P. SHEELA RANI,Associate Professor
+2025-04-02,FN,CSBS,1,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-02,FN,CSBS,2,Mr.S.JAYABALAN,Assistant Professor
+2025-04-02,FN,CSBS,3,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-02,FN,CSBS,4,Mrs. J. NITHYA,Assistant Professor
+2025-04-02,FN,CSBS,5,Mrs.K. BHAVANI,Assistant Professor
+2025-04-02,FN,CSBS,6,Mr.A.ARUN,Assistant Professor
+2025-04-02,FN,CSBS,7,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-02,FN,CSBS,8,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-02,FN,CSBS,9,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-02,FN,CSBS,10,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-02,FN,CSE 1,1,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-02,FN,CSE 1,2,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-02,FN,CSE 1,3,Mrs.R.JANANI,Assistant Professor
+2025-04-02,FN,CSE 1,4,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-02,FN,CSE 1,5,Mrs.D.YAMINI,Assistant Professor
+2025-04-02,FN,CSE 1,6,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-02,FN,CSE 1,7,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-02,FN,CSE 1,8,Mrs.R.REKHA,Assistant Professor
+2025-04-02,FN,CSE 2,1,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-02,FN,CSE 2,2,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-02,FN,CSE 2,3,Dr.S.HEMALATHA,Professor
+2025-04-02,FN,CSE 2,4,Dr.I.THAMARAI,Professor
+2025-04-02,FN,CSE 2,5,Dr.A.ANBARASA PANDIAN,Professor
+2025-04-02,FN,CSE 2,6,Dr.S.SELVAKUMAR,Professor
+2025-04-03,FN,CSBS,1,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-03,FN,CSBS,2,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-03,FN,CSBS,3,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-03,FN,CSBS,4,Dr. P. SHEELA RANI,Associate Professor
+2025-04-03,FN,CSBS,5,Dr.J.SEETHA,Professor
+2025-04-03,FN,CSBS,6,Dr.A.SWAMINATHAN,Professor
+2025-04-03,FN,CSBS,7,Dr. T. VIGNESH,Professor
+2025-04-03,FN,CSBS,8,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-03,FN,CSBS,9,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-03,FN,CSBS,10,Mrs.R.JANANI,Assistant Professor
+2025-04-03,FN,CSE 1,1,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-03,FN,CSE 1,2,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-03,FN,CSE 1,3,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-03,FN,CSE 1,4,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-03,FN,CSE 1,5,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-03,FN,CSE 1,6,Mrs.D.YAMINI,Assistant Professor
+2025-04-03,FN,CSE 1,7,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-03,FN,CSE 1,8,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-03,FN,CSE 2,1,Mrs.R.REKHA,Assistant Professor
+2025-04-03,FN,CSE 2,2,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-03,FN,CSE 2,3,Mr.S.JAYABALAN,Assistant Professor
+2025-04-03,FN,CSE 2,4,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-03,FN,CSE 2,5,Mrs. J. NITHYA,Assistant Professor
+2025-04-03,FN,CSE 2,6,Mrs.K. BHAVANI,Assistant Professor
+2025-04-04,AN,CSBS,1,Mr.A.ARUN,Assistant Professor
+2025-04-04,AN,CSBS,2,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-04,AN,CSBS,3,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-04,AN,CSBS,4,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-04,AN,CSBS,5,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-04,AN,CSBS,6,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-04,AN,CSBS,7,Mrs.R.JANANI,Assistant Professor
+2025-04-04,AN,CSBS,8,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-04,AN,CSBS,9,Mrs.D.YAMINI,Assistant Professor
+2025-04-04,AN,CSBS,10,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-04,AN,CSE 1,1,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-04,AN,CSE 1,2,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-04,AN,CSE 1,3,Dr. P. SHEELA RANI,Associate Professor
+2025-04-04,AN,CSE 1,4,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-04,AN,CSE 1,5,Mrs.R.REKHA,Assistant Professor
+2025-04-04,AN,CSE 1,6,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-04,AN,CSE 1,7,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-04,AN,CSE 1,8,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-04,AN,CSE 2,1,Mr.S.JAYABALAN,Assistant Professor
+2025-04-04,AN,CSE 2,2,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-04,AN,CSE 2,3,Mrs. J. NITHYA,Assistant Professor
+2025-04-04,AN,CSE 2,4,Mrs.K. BHAVANI,Assistant Professor
+2025-04-04,AN,CSE 2,5,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-04,AN,CSE 2,6,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-05,FN,CSBS,1,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-05,FN,CSBS,2,Mrs.R.REKHA,Assistant Professor
+2025-04-05,FN,CSBS,3,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-05,FN,CSBS,4,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-05,FN,CSBS,5,Mr.A.ARUN,Assistant Professor
+2025-04-05,FN,CSBS,6,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-05,FN,CSBS,7,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-05,FN,CSBS,8,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-05,FN,CSBS,9,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-05,FN,CSBS,10,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-05,FN,CSE 1,1,Mr.S.JAYABALAN,Assistant Professor
+2025-04-05,FN,CSE 1,2,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-05,FN,CSE 1,3,Mrs. J. NITHYA,Assistant Professor
+2025-04-05,FN,CSE 1,4,Mrs.K. BHAVANI,Assistant Professor
+2025-04-05,FN,CSE 1,5,Mrs.R.JANANI,Assistant Professor
+2025-04-05,FN,CSE 1,6,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-05,FN,CSE 1,7,Mrs.D.YAMINI,Assistant Professor
+2025-04-05,FN,CSE 1,8,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-05,FN,CSE 2,1,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-05,FN,CSE 2,2,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-05,FN,CSE 2,3,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-05,FN,CSE 2,4,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-05,FN,CSE 2,5,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-05,FN,CSE 2,6,Dr. P. SHEELA RANI,Associate Professor
+2025-04-07,FN,CSBS,1,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-07,FN,CSBS,2,Mr.S.JAYABALAN,Assistant Professor
+2025-04-07,FN,CSBS,3,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-07,FN,CSBS,4,Mrs. J. NITHYA,Assistant Professor
+2025-04-07,FN,CSBS,5,Mrs.K. BHAVANI,Assistant Professor
+2025-04-07,FN,CSBS,6,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-07,FN,CSBS,7,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-07,FN,CSBS,8,Mr.A.ARUN,Assistant Professor
+2025-04-07,FN,CSBS,9,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-07,FN,CSBS,10,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-07,FN,CSE 1,1,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-07,FN,CSE 1,2,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-07,FN,CSE 1,3,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-07,FN,CSE 1,4,Mrs.R.JANANI,Assistant Professor
+2025-04-07,FN,CSE 1,5,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-07,FN,CSE 1,6,Mrs.D.YAMINI,Assistant Professor
+2025-04-07,FN,CSE 1,7,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-07,FN,CSE 1,8,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-07,FN,CSE 2,1,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-07,FN,CSE 2,2,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-07,FN,CSE 2,3,Mrs.R.REKHA,Assistant Professor
+2025-04-07,FN,CSE 2,4,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-07,FN,CSE 2,5,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-07,FN,CSE 2,6,Dr. P. SHEELA RANI,Associate Professor
+2025-04-08,AN,CSBS,1,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-08,AN,CSBS,2,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-08,AN,CSBS,3,Dr. P. SHEELA RANI,Associate Professor
+2025-04-08,AN,CSBS,4,Mr.A.ARUN,Assistant Professor
+2025-04-08,AN,CSBS,5,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-08,AN,CSBS,6,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-08,AN,CSBS,7,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-08,AN,CSBS,8,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-08,AN,CSBS,9,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-08,AN,CSBS,10,Mrs.R.JANANI,Assistant Professor
+2025-04-08,AN,CSE 1,1,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-08,AN,CSE 1,2,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-08,AN,CSE 1,3,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-08,AN,CSE 1,4,Mrs.D.YAMINI,Assistant Professor
+2025-04-08,AN,CSE 1,5,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-08,AN,CSE 1,6,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-08,AN,CSE 1,7,Mrs.R.REKHA,Assistant Professor
+2025-04-08,AN,CSE 1,8,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-08,AN,CSE 2,1,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-08,AN,CSE 2,2,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-08,AN,CSE 2,3,Mr.S.JAYABALAN,Assistant Professor
+2025-04-08,AN,CSE 2,4,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-08,AN,CSE 2,5,Mrs. J. NITHYA,Assistant Professor
+2025-04-08,AN,CSE 2,6,Mrs.K. BHAVANI,Assistant Professor
+2025-04-09,FN,CSBS,1,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-09,FN,CSBS,2,Mrs.D.YAMINI,Assistant Professor
+2025-04-09,FN,CSBS,3,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-09,FN,CSBS,4,Mr.A.ARUN,Assistant Professor
+2025-04-09,FN,CSBS,5,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-09,FN,CSBS,6,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-09,FN,CSBS,7,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-09,FN,CSBS,8,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-09,FN,CSBS,9,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-09,FN,CSBS,10,Mrs.R.JANANI,Assistant Professor
+2025-04-09,FN,CSE 1,1,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-09,FN,CSE 1,2,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-09,FN,CSE 1,3,Dr. S. MURUGANANDAM,Associate Professor
+2025-04-09,FN,CSE 1,4,Dr. K. KIRUTHIKA,Associate Professor
+2025-04-09,FN,CSE 1,5,Dr. P. SHEELA RANI,Associate Professor
+2025-04-09,FN,CSE 1,6,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-09,FN,CSE 1,7,Mrs.R.REKHA,Assistant Professor
+2025-04-09,FN,CSE 1,8,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-09,FN,CSE 2,1,Mr.S.JAYABALAN,Assistant Professor
+2025-04-09,FN,CSE 2,2,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-09,FN,CSE 2,3,Mrs. J. NITHYA,Assistant Professor
+2025-04-09,FN,CSE 2,4,Mrs.K. BHAVANI,Assistant Professor
+2025-04-09,FN,CSE 2,5,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-09,FN,CSE 2,6,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-11,FN,CSBS,1,Mrs.M.PAVITHRA,Assistant Professor
+2025-04-11,FN,CSBS,2,Mrs.R.REKHA,Assistant Professor
+2025-04-11,FN,CSBS,3,Mrs.C.NAVANEETHA,Assistant Professor
+2025-04-11,FN,CSBS,4,Mrs. R.VANIDHASRI,Assistant Professor
+2025-04-11,FN,CSBS,5,Mr.A.ARUN,Assistant Professor
+2025-04-11,FN,CSBS,6,Mrs.P.VIDYASRI,Assistant Professor
+2025-04-11,FN,CSBS,7,Mrs. R.A. MABEL ROSE,Assistant Professor
+2025-04-11,FN,CSBS,8,Mrs. J. ANCY JOSE,Assistant Professor
+2025-04-11,FN,CSBS,9,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-11,FN,CSBS,10,Mrs.N.UMAMAHESWARI,Assistant Professor
+2025-04-11,FN,CSE 1,1,Mr.S.JAYABALAN,Assistant Professor
+2025-04-11,FN,CSE 1,2,Mrs. D.K.GERIYAASHAKTHI,Assistant Professor
+2025-04-11,FN,CSE 1,3,Mrs. J. NITHYA,Assistant Professor
+2025-04-11,FN,CSE 1,4,Mrs.K. BHAVANI,Assistant Professor
+2025-04-11,FN,CSE 1,5,Mrs.R.JANANI,Assistant Professor
+2025-04-11,FN,CSE 1,6,Mrs.K.SUPRIYA,Assistant Professor
+2025-04-11,FN,CSE 1,7,Mrs.D.YAMINI,Assistant Professor
+2025-04-11,FN,CSE 1,8,Mrs.S.RAHINI SUDHA,Assistant Professor
+2025-04-11,FN,CSE 2,1,Mrs.S.YUVASHREE,Assistant Professor
+2025-04-11,FN,CSE 2,2,Mr.M.VENGADANATHAN,Assistant Professor
+2025-04-11,FN,CSE 2,3,Mrs.R.SRIVIDHYA,Assistant Professor
+2025-04-11,FN,CSE 2,4,Dr. K. NAGALAKSHMI,Assistant Professor
+2025-04-11,FN,CSE 2,5,Dr.J.SEETHA,Professor
+2025-04-11,FN,CSE 2,6,Dr.A.SWAMINATHAN,Professor
